@@ -11,8 +11,14 @@ I still think they should make a feature like this for each of their company, wh
 But until then, I'll just keep making, building, and improving this project. Stay tuned.
 
 
-![Version](https://img.shields.io/badge/version-12.7-blue)
+![Version](https://img.shields.io/badge/version-12.10-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
+
+## 本机分支状态
+
+- **已提交**：本机清单版本为 `12.10.0`，userscript 版本为 `12.10`。`b7fe23f` 增加紧凑提问导航条；`649ff33` 与 `b66e481` 调整 ChatGPT 虚拟列表和长会话索引。这里不等于发行包或外部安装入口已更新。
+- **验证边界**：本轮仅通过脚本语法检查。[测试指南](TESTING.md)与仓库中的虚拟化探针使用夹具；该证据不能替代当前网站、扩展环境或其他浏览器的交互验收。
+- **下一步**：先用合成的长会话夹具核对索引不只包含当前视口，首末提问能定位，切换会话不残留上一段索引，导航条关闭状态能保留。先稳定 ChatGPT 路径，再扩展浏览器和其他平台；不使用真实会话内容做回归样本。
 
 ## Supported Platforms
 
