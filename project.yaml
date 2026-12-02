@@ -1,0 +1,45 @@
+# ==============================================================================
+# Project Metadata & Semantic Identity (project.yaml)
+# 自动由 gproject 本地扫描建档生成；请按需补充 why 与 relations。
+# ==============================================================================
+
+schema_version: 1
+id: "ai-conversation-navigator"
+name: "AI Conversation Navigator"
+summary: "A browser userscript that adds an orbital navigation system to long AI chat conversations. Quickly jump to any of your previous questions with a single click."
+why: ""
+
+status: active
+type: repository
+maturity: experimental
+
+scope:
+  type: repository
+  ref: null
+
+repo:
+  provider: github
+  owner: epodak
+  name: "ai-conversation-navigator"
+  default_branch: "main"
+
+workspace:
+  preferred_name: "ai-conversation-navigator"
+  locations:
+    windows:
+      - "D:/_AI/10_DOING/ai-conversation-navigator"
+
+relations:
+  belongs_to: []
+  related: []
+
+capabilities:
+  stack:
+    - nodejs
+  tags:
+    - "doing"
+
+agent:
+  docs_portal: "README.md"
+  sync_to_catalog: true
+  generated_by: "gproject-local-bootstrap"
